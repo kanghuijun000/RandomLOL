@@ -5,11 +5,11 @@ const STYLES = ["극딜", "브루저", "탱", "공속"];
 // 한 챔피언이 여러 라인에 들어갈 수 있어 유연한 픽도 등장한다.
 const LANE_CHAMPION_IDS = {
   "탑": [
-    "Aatrox","Camille","Darius","Fiora","Garen","Gnar","Gwen","Illaoi",
+    "Aatrox","Anivia","Camille","Cassiopeia","Darius","Fiora","Garen","Gnar","Gwen","Illaoi",
     "Irelia","Jax","Jayce","Kayle","Kennen","KSante","Malphite","Mordekaiser",
     "Nasus","Olaf","Ornn","Pantheon","Poppy","Quinn","Renekton","Riven",
     "Rumble","Sett","Shen","Singed","Sion","TahmKench","Teemo","Trundle",
-    "Tryndamere","Urgot","Volibear","MonkeyKing","Yone","Yorick","Gragas"
+    "Tryndamere","Urgot","Vayne","Volibear","MonkeyKing","Yone","Yorick","Gragas","Zaahen"
   ],
   "정글": [
     "Amumu","Belveth","Brand","Briar","Diana","Ekko","Elise","Evelynn",
@@ -17,26 +17,26 @@ const LANE_CHAMPION_IDS = {
     "Kayn","KhaZix","Kindred","LeeSin","Lillia","MasterYi","Nidalee","Nocturne",
     "Nunu","Olaf","Pantheon","Poppy","Rammus","RekSai","Rengar","Sejuani",
     "Shaco","Shyvana","Skarner","Taliyah","Talon","Trundle","Udyr","Vi",
-    "Viego","Volibear","Warwick","MonkeyKing","XinZhao","Zac"
+    "Viego","Volibear","Warwick","MonkeyKing","XinZhao","Zac","Zyra","Naafiri"
   ],
   "미드": [
     "Ahri","Akali","Anivia","Annie","AurelionSol","Azir","Cassiopeia","Corki",
     "Ekko","Fizz","Galio","Hwei","Kassadin","Katarina","LeBlanc","Lissandra",
     "Lux","Malzahar","Naafiri","Neeko","Orianna","Qiyana","Ryze","Sylas",
     "Syndra","Taliyah","Talon","TwistedFate","Veigar","Velkoz","Vex","Viktor",
-    "Vladimir","Xerath","Yasuo","Yone","Zed","Ziggs","Zoe","AurelionSol",
+    "Vladimir","Xerath","Yasuo","Yone","Zed","Ziggs","Zoe","Locke",
     "Akshan","Jayce","Gragas","Pantheon"
   ],
   "바텀": [
     "Aphelios","Ashe","Caitlyn","Corki","Draven","Ezreal","Jhin","Jinx",
     "KaiSa","Kalista","KogMaw","Lucian","MissFortune","Nilah","Samira",
     "Senna","Sivir","Smolder","Tristana","Twitch","Varus","Vayne","Xayah",
-    "Yasuo","Zeri","Ziggs","Seraphine","Swain"
+    "Yasuo","Yunara","Mel","Hwei","Karthus","Zeri","Ziggs","Seraphine","Swain"
   ],
   "서포터": [
     "Alistar","Bard","Blitzcrank","Brand","Braum","Janna","Karma","Leona",
     "Lulu","Lux","Maokai","Milio","Morgana","Nami","Nautilus","Neeko",
-    "Pyke","Rakan","Rell","Renata","Senna","Seraphine","Sona","Soraka",
+    "Pyke","Rakan","Rell","RenataGlasc","Poppy","Galio","Senna","Seraphine","Sona","Soraka",
     "Swain","TahmKench","Taric","Thresh","Velkoz","Xerath","Yuumi","Zilean",
     "Zyra"
   ]
